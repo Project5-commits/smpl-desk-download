@@ -10,7 +10,7 @@
 
 Актуальные файлы установщика и архива доступны на странице [Releases](https://github.com/Project5-commits/smpl-desk-download/releases/latest):
 
-- **Windows (64-bit, Windows 10 / 11):** `SMPL.Desk_0.3.0_x64-setup.exe` (установщик NSIS)
+- **Windows (64-bit, Windows 10 / 11):** `SMPL_Desk_0.3.0_x64-setup.exe` (установщик NSIS)
 - **macOS (Universal — Apple Silicon M1–M4 и Intel):** `SMPL_Desk_0.3.0_universal_macos.app.zip`
 - **Контрольные суммы:** `SHA256SUMS.txt`
 
@@ -45,7 +45,7 @@
 
 **Windows (PowerShell):**
 ```powershell
-Get-FileHash ".\SMPL Desk_0.3.0_x64-setup.exe" -Algorithm SHA256
+Get-FileHash ".\SMPL_Desk_0.3.0_x64-setup.exe" -Algorithm SHA256
 ```
 
 **macOS (Терминал):**
