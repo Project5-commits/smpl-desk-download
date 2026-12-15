@@ -1,2 +1,2 @@
 35a8ae9994d9e150ffaba8c2f052bff741718e817b79acaad6fded5cac726423  SMPL_Desk_0.3.0_x64-setup.exe
-9866e0f29f4001eedb1cae5732fbc97cf44651ca94834b2a5d27aae0413711f3  SMPL_Desk_0.3.0_universal_macos.app.zip
+e90cc96e686ca3e11e32209a43509f20fd3881c4a789c65a687423b80bb999fe  SMPL_Desk_0.3.0_universal_macos.app.zip
